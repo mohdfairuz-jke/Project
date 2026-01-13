@@ -8,7 +8,7 @@
 
 const char* host = "esp32";
 const char* ssid = "JKE-TP-01";
-const char* password = "JKE@2024";
+const char* password = "JKE@2026";
 
 //variabls to blink without delay:
 const int led = 23;
